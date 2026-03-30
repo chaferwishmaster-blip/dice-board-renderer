@@ -1,0 +1,22 @@
+{
+  "DICE.Title": "Рендер кісток на полі",
+  "DICE.AddButton": "🎲 Додати кістку",
+  "DICE.ClearButton": "🗑️ Очистити",
+  "DICE.DialogTitle": "Вибрати тип кістки",
+  "DICE.D4": "D4 (4-гранна)",
+  "DICE.D6": "D6 (6-гранна) - Куб",
+  "DICE.D8": "D8 (8-гранна)",
+  "DICE.D12": "D12 (12-гранна)",
+  "DICE.D20": "D20 (20-гранна)",
+  "DICE.D100": "D100 (Процентна)",
+  "DICE.RotateX": "Обернути X",
+  "DICE.RotateY": "Обернути Y",
+  "DICE.RotateZ": "Обернути Z",
+  "DICE.RotateCW": "⟳ 90°",
+  "DICE.RotateCCW": "⟲ -90°",
+  "DICE.Delete": "Видалити",
+  "DICE.ConfirmClear": "Видалити всі кістки з поля?",
+  "DICE.CreateCommand": "Створити кістку",
+  "DICE.ClearCommand": "Видалити всі кістки",
+  "DICE.NoCanvas": "Полотно повинно бути ініціалізовано насамперед"
+}

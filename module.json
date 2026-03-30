@@ -1,0 +1,35 @@
+{
+  "id": "dice-board-renderer",
+  "title": "Dice Board Renderer",
+  "description": "Render and manage 3D dice on the game board. Place dice, rotate them to any side, and keep them on the board until manually deleted. Perfect for tabletop RPGs.",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "compatibility": {
+    "minimum": 12,
+    "verified": 12
+  },
+  "styles": [
+    "css/styles.css"
+  ],
+  "scripts": [
+    "libs/three.min.js",
+    "js/dice-factory.js",
+    "js/dice-manager.js",
+    "js/module.js"
+  ],
+  "languages": [
+    {
+      "lang": "uk",
+      "name": "Українська",
+      "path": "lang/uk.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "",
+  "manifest": "",
+  "download": ""
+}

@@ -1,0 +1,22 @@
+{
+  "DICE.Title": "Dice Board Renderer",
+  "DICE.AddButton": "🎲 Add Dice",
+  "DICE.ClearButton": "🗑️ Clear All",
+  "DICE.DialogTitle": "Select Dice Type",
+  "DICE.D4": "D4 (4-sided)",
+  "DICE.D6": "D6 (6-sided) - Cube",
+  "DICE.D8": "D8 (8-sided)",
+  "DICE.D12": "D12 (12-sided)",
+  "DICE.D20": "D20 (20-sided)",
+  "DICE.D100": "D100 (Percentile)",
+  "DICE.RotateX": "Rotate X",
+  "DICE.RotateY": "Rotate Y",
+  "DICE.RotateZ": "Rotate Z",
+  "DICE.RotateCW": "⟳ 90°",
+  "DICE.RotateCCW": "⟲ -90°",
+  "DICE.Delete": "Delete",
+  "DICE.ConfirmClear": "Delete all dice from the board?",
+  "DICE.CreateCommand": "Create a dice",
+  "DICE.ClearCommand": "Delete all dice",
+  "DICE.NoCanvas": "Canvas must be initialized first"
+}

@@ -1,0 +1,37 @@
+# Ignore compiled files
+*.min.js
+!libs/three.min.js
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Ignore IDE
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Ignore build artifacts
+dist/
+build/
+out/
+
+# Ignore npm
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Ignore testing
+.coverage/
+.nyc_output/
+*.lcov
+
+# Ignore temp files
+temp/
+tmp/
+*.temp
